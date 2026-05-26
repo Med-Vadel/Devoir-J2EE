@@ -1,0 +1,18 @@
+# Maven build
+target/
+
+# Tomcat
+.tomcat/
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tempCodeRunnerFile.py
