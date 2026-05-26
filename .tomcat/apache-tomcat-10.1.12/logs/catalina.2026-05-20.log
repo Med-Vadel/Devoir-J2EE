@@ -1,0 +1,396 @@
+20-May-2026 20:25:03.567 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.12
+20-May-2026 20:25:03.580 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Aug 8 2023 19:16:13 UTC
+20-May-2026 20:25:03.581 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.12.0
+20-May-2026 20:25:03.581 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+20-May-2026 20:25:03.582 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+20-May-2026 20:25:03.582 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+20-May-2026 20:25:03.583 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-17
+20-May-2026 20:25:03.583 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.12+8-LTS-286
+20-May-2026 20:25:03.584 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+20-May-2026 20:25:03.584 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\dell\Desktop\Projet-IA\.tomcat\apache-tomcat-10.1.12
+20-May-2026 20:25:03.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\dell\Desktop\Projet-IA\.tomcat\apache-tomcat-10.1.12
+20-May-2026 20:25:03.610 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\dell\Desktop\Projet-IA\.tomcat\apache-tomcat-10.1.12\conf\logging.properties
+20-May-2026 20:25:03.610 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+20-May-2026 20:25:03.610 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+20-May-2026 20:25:03.612 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+20-May-2026 20:25:03.612 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+20-May-2026 20:25:03.612 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+20-May-2026 20:25:03.612 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+20-May-2026 20:25:03.613 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+20-May-2026 20:25:03.613 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+20-May-2026 20:25:03.613 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\dell\Desktop\Projet-IA\.tomcat\apache-tomcat-10.1.12
+20-May-2026 20:25:03.614 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\dell\Desktop\Projet-IA\.tomcat\apache-tomcat-10.1.12
+20-May-2026 20:25:03.614 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\dell\Desktop\Projet-IA\.tomcat\apache-tomcat-10.1.12\temp
+20-May-2026 20:25:03.630 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;c:\Users\dell\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\dell\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\dell\AppData\Local\Programs\Microsoft VS Code;C:\app\dell\product\23ai\dbhomeFree\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;c:\Users\dell\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Users\dell\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\dell\AppData\Local\Programs\Python\Python312\;C:\Users\dell\AppData\Local\Microsoft\WindowsApps;C:\Users\dell\AppData\Local\Programs\Microsoft VS Code\bin;C:\flutter\bin;C:\Program Files\Android\Android Studio\bin;C:\AndroidSdk\cmdline-tools\latest\bin;C:\Users\dell\AppData\Roaming\npm;C:\Users\dell\.dotnet\tools;C:\Program Files\Java\jdk-17;C:\AndroidSdk\platform-tools;C:\php-8.3.17-nts-Win32-vs16-x64;C:\Users\dell\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\dell\AppData\Local\MongoDBCompass\mongosh-2.5.9-win32-x64\bin;C:\Users\dell\AppData\Local\Programs\Antigravity\bin;C:\Program Files\swipl\bin;c:\Users\dell\.vscode\extensions\vscjava.vscode-java-debug-0.59.0\bundled\scripts\noConfigScripts;c:\Users\dell\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\scripts\noConfigScripts;.]
+20-May-2026 20:25:04.362 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8081"]
+20-May-2026 20:25:04.420 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1361] milliseconds
+20-May-2026 20:25:04.529 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+20-May-2026 20:25:04.530 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.12]
+20-May-2026 20:25:04.611 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\dell\Desktop\Projet-IA\.tomcat\apache-tomcat-10.1.12\webapps\jakarta-coefficient-app.war]
+20-May-2026 20:25:04.679 INFO [main] org.apache.catalina.startup.ExpandWar.expand An expanded directory [C:\Users\dell\Desktop\Projet-IA\.tomcat\apache-tomcat-10.1.12\webapps\jakarta-coefficient-app] was found with a last modified time that did not match the associated WAR. It will be deleted.
+20-May-2026 20:25:07.675 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+20-May-2026 20:25:07.792 INFO [main] org.jboss.weld.environment.servlet.EnhancedListener.onStartup WELD-ENV-001008: Initialize Weld using ServletContainerInitializer
+20-May-2026 20:25:07.867 INFO [main] org.jboss.weld.bootstrap.WeldStartup.<clinit> WELD-000900: 5.1.0 (Final)
+20-May-2026 20:25:08.683 INFO [main] org.jboss.weld.bootstrap.WeldStartup.startContainer WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+20-May-2026 20:25:09.842 INFO [main] org.jboss.weld.environment.tomcat.TomcatContainer.initialize WELD-ENV-001100: Tomcat 7+ detected, CDI injection will be available in Servlets, Filters and Listeners.
+20-May-2026 20:25:10.451 INFO [main] org.jboss.weld.environment.servlet.Listener.contextInitialized WELD-ENV-001006: org.jboss.weld.environment.servlet.EnhancedListener used to initialize Weld
+20-May-2026 20:25:10.452 INFO [main] org.jboss.weld.environment.servlet.EnhancedListener.contextInitialized WELD-ENV-001009: org.jboss.weld.environment.servlet.Listener used for ServletRequest and HttpSession notifications
+20-May-2026 20:25:10.599 WARNING [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [142] milliseconds.
+20-May-2026 20:25:10.749 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\dell\Desktop\Projet-IA\.tomcat\apache-tomcat-10.1.12\webapps\jakarta-coefficient-app.war] has finished in [6,137] ms
+20-May-2026 20:25:10.754 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-IA\.tomcat\apache-tomcat-10.1.12\webapps\docs]
+20-May-2026 20:25:10.894 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-IA\.tomcat\apache-tomcat-10.1.12\webapps\docs] has finished in [140] ms
+20-May-2026 20:25:10.895 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-IA\.tomcat\apache-tomcat-10.1.12\webapps\examples]
+20-May-2026 20:25:12.374 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-IA\.tomcat\apache-tomcat-10.1.12\webapps\examples] has finished in [1,478] ms
+20-May-2026 20:25:12.375 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-IA\.tomcat\apache-tomcat-10.1.12\webapps\host-manager]
+20-May-2026 20:25:12.515 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-IA\.tomcat\apache-tomcat-10.1.12\webapps\host-manager] has finished in [140] ms
+20-May-2026 20:25:12.516 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-IA\.tomcat\apache-tomcat-10.1.12\webapps\manager]
+20-May-2026 20:25:12.645 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-IA\.tomcat\apache-tomcat-10.1.12\webapps\manager] has finished in [128] ms
+20-May-2026 20:25:12.646 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-IA\.tomcat\apache-tomcat-10.1.12\webapps\ROOT]
+20-May-2026 20:25:12.740 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-IA\.tomcat\apache-tomcat-10.1.12\webapps\ROOT] has finished in [94] ms
+20-May-2026 20:25:12.754 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8081"]
+20-May-2026 20:25:12.998 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [8576] milliseconds
+20-May-2026 20:43:44.414 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.12
+20-May-2026 20:43:44.425 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Aug 8 2023 19:16:13 UTC
+20-May-2026 20:43:44.426 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.12.0
+20-May-2026 20:43:44.427 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+20-May-2026 20:43:44.427 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+20-May-2026 20:43:44.428 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+20-May-2026 20:43:44.429 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-17
+20-May-2026 20:43:44.429 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.12+8-LTS-286
+20-May-2026 20:43:44.429 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+20-May-2026 20:43:44.430 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12
+20-May-2026 20:43:44.430 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12
+20-May-2026 20:43:44.468 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\conf\logging.properties
+20-May-2026 20:43:44.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+20-May-2026 20:43:44.470 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+20-May-2026 20:43:44.470 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+20-May-2026 20:43:44.470 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+20-May-2026 20:43:44.471 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+20-May-2026 20:43:44.472 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+20-May-2026 20:43:44.472 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+20-May-2026 20:43:44.472 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+20-May-2026 20:43:44.473 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12
+20-May-2026 20:43:44.473 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12
+20-May-2026 20:43:44.473 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\temp
+20-May-2026 20:43:44.492 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;c:\Users\dell\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\dell\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\dell\AppData\Local\Programs\Microsoft VS Code;C:\app\dell\product\23ai\dbhomeFree\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;c:\Users\dell\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Users\dell\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\dell\AppData\Local\Programs\Python\Python312\;C:\Users\dell\AppData\Local\Microsoft\WindowsApps;C:\Users\dell\AppData\Local\Programs\Microsoft VS Code\bin;C:\flutter\bin;C:\Program Files\Android\Android Studio\bin;C:\AndroidSdk\cmdline-tools\latest\bin;C:\Users\dell\AppData\Roaming\npm;C:\Users\dell\.dotnet\tools;C:\Program Files\Java\jdk-17;C:\AndroidSdk\platform-tools;C:\php-8.3.17-nts-Win32-vs16-x64;C:\Users\dell\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\dell\AppData\Local\MongoDBCompass\mongosh-2.5.9-win32-x64\bin;C:\Users\dell\AppData\Local\Programs\Antigravity\bin;C:\Program Files\swipl\bin;c:\Users\dell\.vscode\extensions\vscjava.vscode-java-debug-0.59.0\bundled\scripts\noConfigScripts;.]
+20-May-2026 20:43:45.069 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8081"]
+20-May-2026 20:43:45.134 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1232] milliseconds
+20-May-2026 20:43:45.278 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+20-May-2026 20:43:45.278 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.12]
+20-May-2026 20:43:45.376 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\jakarta-coefficient-app.war]
+20-May-2026 20:43:47.723 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+20-May-2026 20:43:47.850 INFO [main] org.jboss.weld.environment.servlet.EnhancedListener.onStartup WELD-ENV-001008: Initialize Weld using ServletContainerInitializer
+20-May-2026 20:43:47.940 INFO [main] org.jboss.weld.bootstrap.WeldStartup.<clinit> WELD-000900: 5.1.0 (Final)
+20-May-2026 20:43:49.037 INFO [main] org.jboss.weld.bootstrap.WeldStartup.startContainer WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+20-May-2026 20:43:50.259 INFO [main] org.jboss.weld.environment.tomcat.TomcatContainer.initialize WELD-ENV-001100: Tomcat 7+ detected, CDI injection will be available in Servlets, Filters and Listeners.
+20-May-2026 20:43:50.907 INFO [main] org.jboss.weld.environment.servlet.Listener.contextInitialized WELD-ENV-001006: org.jboss.weld.environment.servlet.EnhancedListener used to initialize Weld
+20-May-2026 20:43:50.907 INFO [main] org.jboss.weld.environment.servlet.EnhancedListener.contextInitialized WELD-ENV-001009: org.jboss.weld.environment.servlet.Listener used for ServletRequest and HttpSession notifications
+20-May-2026 20:43:51.065 WARNING [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [149] milliseconds.
+20-May-2026 20:43:51.182 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\jakarta-coefficient-app.war] has finished in [5,805] ms
+20-May-2026 20:43:51.185 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\docs]
+20-May-2026 20:43:51.328 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\docs] has finished in [140] ms
+20-May-2026 20:43:51.330 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\examples]
+20-May-2026 20:43:52.658 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\examples] has finished in [1,328] ms
+20-May-2026 20:43:52.659 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\host-manager]
+20-May-2026 20:43:52.785 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\host-manager] has finished in [126] ms
+20-May-2026 20:43:52.786 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\manager]
+20-May-2026 20:43:52.912 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\manager] has finished in [122] ms
+20-May-2026 20:43:52.913 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\ROOT]
+20-May-2026 20:43:52.987 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\ROOT] has finished in [73] ms
+20-May-2026 20:43:52.999 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8081"]
+20-May-2026 20:43:53.174 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [8038] milliseconds
+20-May-2026 20:46:39.830 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.12
+20-May-2026 20:46:39.840 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Aug 8 2023 19:16:13 UTC
+20-May-2026 20:46:39.841 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.12.0
+20-May-2026 20:46:39.841 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+20-May-2026 20:46:39.842 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+20-May-2026 20:46:39.842 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+20-May-2026 20:46:39.842 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-17
+20-May-2026 20:46:39.842 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.12+8-LTS-286
+20-May-2026 20:46:39.842 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+20-May-2026 20:46:39.843 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12
+20-May-2026 20:46:39.843 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12
+20-May-2026 20:46:39.864 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\conf\logging.properties
+20-May-2026 20:46:39.865 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+20-May-2026 20:46:39.866 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+20-May-2026 20:46:39.866 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+20-May-2026 20:46:39.866 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+20-May-2026 20:46:39.867 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+20-May-2026 20:46:39.869 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+20-May-2026 20:46:39.870 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+20-May-2026 20:46:39.871 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+20-May-2026 20:46:39.872 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12
+20-May-2026 20:46:39.872 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12
+20-May-2026 20:46:39.873 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\temp
+20-May-2026 20:46:39.895 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;c:\Users\dell\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\dell\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\dell\AppData\Local\Programs\Microsoft VS Code;C:\app\dell\product\23ai\dbhomeFree\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;c:\Users\dell\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Users\dell\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\dell\AppData\Local\Programs\Python\Python312\;C:\Users\dell\AppData\Local\Microsoft\WindowsApps;C:\Users\dell\AppData\Local\Programs\Microsoft VS Code\bin;C:\flutter\bin;C:\Program Files\Android\Android Studio\bin;C:\AndroidSdk\cmdline-tools\latest\bin;C:\Users\dell\AppData\Roaming\npm;C:\Users\dell\.dotnet\tools;C:\Program Files\Java\jdk-17;C:\AndroidSdk\platform-tools;C:\php-8.3.17-nts-Win32-vs16-x64;C:\Users\dell\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\dell\AppData\Local\MongoDBCompass\mongosh-2.5.9-win32-x64\bin;C:\Users\dell\AppData\Local\Programs\Antigravity\bin;C:\Program Files\swipl\bin;c:\Users\dell\.vscode\extensions\vscjava.vscode-java-debug-0.59.0\bundled\scripts\noConfigScripts;.]
+20-May-2026 20:46:40.519 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8081"]
+20-May-2026 20:46:40.610 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1194] milliseconds
+20-May-2026 20:46:40.774 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+20-May-2026 20:46:40.775 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.12]
+20-May-2026 20:46:40.855 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\jakarta-coefficient-app.war]
+20-May-2026 20:46:43.144 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+20-May-2026 20:46:43.306 INFO [main] org.jboss.weld.environment.servlet.EnhancedListener.onStartup WELD-ENV-001008: Initialize Weld using ServletContainerInitializer
+20-May-2026 20:46:43.405 INFO [main] org.jboss.weld.bootstrap.WeldStartup.<clinit> WELD-000900: 5.1.0 (Final)
+20-May-2026 20:46:44.572 INFO [main] org.jboss.weld.bootstrap.WeldStartup.startContainer WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+20-May-2026 20:46:45.610 INFO [main] org.jboss.weld.environment.tomcat.TomcatContainer.initialize WELD-ENV-001100: Tomcat 7+ detected, CDI injection will be available in Servlets, Filters and Listeners.
+20-May-2026 20:46:46.305 INFO [main] org.jboss.weld.environment.servlet.Listener.contextInitialized WELD-ENV-001006: org.jboss.weld.environment.servlet.EnhancedListener used to initialize Weld
+20-May-2026 20:46:46.305 INFO [main] org.jboss.weld.environment.servlet.EnhancedListener.contextInitialized WELD-ENV-001009: org.jboss.weld.environment.servlet.Listener used for ServletRequest and HttpSession notifications
+20-May-2026 20:46:46.475 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\jakarta-coefficient-app.war] has finished in [5,620] ms
+20-May-2026 20:46:46.477 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\docs]
+20-May-2026 20:46:46.578 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\docs] has finished in [102] ms
+20-May-2026 20:46:46.579 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\examples]
+20-May-2026 20:46:47.713 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\examples] has finished in [1,134] ms
+20-May-2026 20:46:47.714 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\host-manager]
+20-May-2026 20:46:47.855 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\host-manager] has finished in [141] ms
+20-May-2026 20:46:47.858 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\manager]
+20-May-2026 20:46:47.969 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\manager] has finished in [113] ms
+20-May-2026 20:46:47.970 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\ROOT]
+20-May-2026 20:46:48.030 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\ROOT] has finished in [60] ms
+20-May-2026 20:46:48.039 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8081"]
+20-May-2026 20:46:48.183 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [7571] milliseconds
+20-May-2026 20:49:07.103 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.12
+20-May-2026 20:49:07.114 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Aug 8 2023 19:16:13 UTC
+20-May-2026 20:49:07.115 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.12.0
+20-May-2026 20:49:07.115 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+20-May-2026 20:49:07.115 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+20-May-2026 20:49:07.116 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+20-May-2026 20:49:07.116 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-17
+20-May-2026 20:49:07.117 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.12+8-LTS-286
+20-May-2026 20:49:07.117 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+20-May-2026 20:49:07.119 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12
+20-May-2026 20:49:07.125 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12
+20-May-2026 20:49:07.150 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\conf\logging.properties
+20-May-2026 20:49:07.151 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+20-May-2026 20:49:07.152 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+20-May-2026 20:49:07.152 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+20-May-2026 20:49:07.153 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+20-May-2026 20:49:07.153 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+20-May-2026 20:49:07.153 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+20-May-2026 20:49:07.154 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+20-May-2026 20:49:07.154 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+20-May-2026 20:49:07.156 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12
+20-May-2026 20:49:07.157 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12
+20-May-2026 20:49:07.158 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\temp
+20-May-2026 20:49:07.178 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;c:\Users\dell\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\dell\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\dell\AppData\Local\Programs\Microsoft VS Code;C:\app\dell\product\23ai\dbhomeFree\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;c:\Users\dell\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Users\dell\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\dell\AppData\Local\Programs\Python\Python312\;C:\Users\dell\AppData\Local\Microsoft\WindowsApps;C:\Users\dell\AppData\Local\Programs\Microsoft VS Code\bin;C:\flutter\bin;C:\Program Files\Android\Android Studio\bin;C:\AndroidSdk\cmdline-tools\latest\bin;C:\Users\dell\AppData\Roaming\npm;C:\Users\dell\.dotnet\tools;C:\Program Files\Java\jdk-17;C:\AndroidSdk\platform-tools;C:\php-8.3.17-nts-Win32-vs16-x64;C:\Users\dell\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\dell\AppData\Local\MongoDBCompass\mongosh-2.5.9-win32-x64\bin;C:\Users\dell\AppData\Local\Programs\Antigravity\bin;C:\Program Files\swipl\bin;c:\Users\dell\.vscode\extensions\vscjava.vscode-java-debug-0.59.0\bundled\scripts\noConfigScripts;c:\Users\dell\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\scripts\noConfigScripts;.]
+20-May-2026 20:49:07.662 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8081"]
+20-May-2026 20:49:07.729 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1447] milliseconds
+20-May-2026 20:49:07.876 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+20-May-2026 20:49:07.877 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.12]
+20-May-2026 20:49:07.930 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\jakarta-coefficient-app.war]
+20-May-2026 20:49:10.584 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+20-May-2026 20:49:10.713 INFO [main] org.jboss.weld.environment.servlet.EnhancedListener.onStartup WELD-ENV-001008: Initialize Weld using ServletContainerInitializer
+20-May-2026 20:49:10.812 INFO [main] org.jboss.weld.bootstrap.WeldStartup.<clinit> WELD-000900: 5.1.0 (Final)
+20-May-2026 20:49:11.773 INFO [main] org.jboss.weld.bootstrap.WeldStartup.startContainer WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+20-May-2026 20:49:12.631 INFO [main] org.jboss.weld.environment.tomcat.TomcatContainer.initialize WELD-ENV-001100: Tomcat 7+ detected, CDI injection will be available in Servlets, Filters and Listeners.
+20-May-2026 20:49:13.992 INFO [main] org.jboss.weld.environment.servlet.Listener.contextInitialized WELD-ENV-001006: org.jboss.weld.environment.servlet.EnhancedListener used to initialize Weld
+20-May-2026 20:49:13.995 INFO [main] org.jboss.weld.environment.servlet.EnhancedListener.contextInitialized WELD-ENV-001009: org.jboss.weld.environment.servlet.Listener used for ServletRequest and HttpSession notifications
+20-May-2026 20:49:14.125 WARNING [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [123] milliseconds.
+20-May-2026 20:49:14.240 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\jakarta-coefficient-app.war] has finished in [6,310] ms
+20-May-2026 20:49:14.241 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\docs]
+20-May-2026 20:49:14.414 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\docs] has finished in [173] ms
+20-May-2026 20:49:14.415 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\examples]
+20-May-2026 20:49:15.520 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\examples] has finished in [1,104] ms
+20-May-2026 20:49:15.522 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\host-manager]
+20-May-2026 20:49:15.634 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\host-manager] has finished in [113] ms
+20-May-2026 20:49:15.635 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\manager]
+20-May-2026 20:49:15.719 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\manager] has finished in [84] ms
+20-May-2026 20:49:15.719 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\ROOT]
+20-May-2026 20:49:15.770 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\ROOT] has finished in [51] ms
+20-May-2026 20:49:15.778 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8081"]
+20-May-2026 20:49:15.888 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [8158] milliseconds
+20-May-2026 20:49:54.625 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.12
+20-May-2026 20:49:54.635 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Aug 8 2023 19:16:13 UTC
+20-May-2026 20:49:54.636 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.12.0
+20-May-2026 20:49:54.636 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+20-May-2026 20:49:54.636 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+20-May-2026 20:49:54.637 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+20-May-2026 20:49:54.637 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-17
+20-May-2026 20:49:54.637 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.12+8-LTS-286
+20-May-2026 20:49:54.639 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+20-May-2026 20:49:54.639 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12
+20-May-2026 20:49:54.640 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12
+20-May-2026 20:49:54.666 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\conf\logging.properties
+20-May-2026 20:49:54.667 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+20-May-2026 20:49:54.667 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+20-May-2026 20:49:54.667 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+20-May-2026 20:49:54.668 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+20-May-2026 20:49:54.668 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+20-May-2026 20:49:54.668 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+20-May-2026 20:49:54.669 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+20-May-2026 20:49:54.669 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+20-May-2026 20:49:54.670 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12
+20-May-2026 20:49:54.670 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12
+20-May-2026 20:49:54.670 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\temp
+20-May-2026 20:49:54.692 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;c:\Users\dell\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\dell\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\dell\AppData\Local\Programs\Microsoft VS Code;C:\app\dell\product\23ai\dbhomeFree\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;c:\Users\dell\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Users\dell\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\dell\AppData\Local\Programs\Python\Python312\;C:\Users\dell\AppData\Local\Microsoft\WindowsApps;C:\Users\dell\AppData\Local\Programs\Microsoft VS Code\bin;C:\flutter\bin;C:\Program Files\Android\Android Studio\bin;C:\AndroidSdk\cmdline-tools\latest\bin;C:\Users\dell\AppData\Roaming\npm;C:\Users\dell\.dotnet\tools;C:\Program Files\Java\jdk-17;C:\AndroidSdk\platform-tools;C:\php-8.3.17-nts-Win32-vs16-x64;C:\Users\dell\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\dell\AppData\Local\MongoDBCompass\mongosh-2.5.9-win32-x64\bin;C:\Users\dell\AppData\Local\Programs\Antigravity\bin;C:\Program Files\swipl\bin;c:\Users\dell\.vscode\extensions\vscjava.vscode-java-debug-0.59.0\bundled\scripts\noConfigScripts;c:\Users\dell\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\scripts\noConfigScripts;.]
+20-May-2026 20:49:55.218 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8081"]
+20-May-2026 20:49:55.251 SEVERE [main] org.apache.catalina.util.LifecycleBase.handleSubClassException Failed to initialize component [Connector["http-nio-8081"]]
+	org.apache.catalina.LifecycleException: Protocol handler initialization failed
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1015)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:136)
+		at org.apache.catalina.core.StandardService.initInternal(StandardService.java:549)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:136)
+		at org.apache.catalina.core.StandardServer.initInternal(StandardServer.java:1011)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:136)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:747)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:769)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.catalina.startup.Bootstrap.load(Bootstrap.java:307)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:477)
+	Caused by: java.net.BindException: Address already in use: bind
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:555)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:337)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:294)
+		at org.apache.tomcat.util.net.NioEndpoint.initServerSocket(NioEndpoint.java:247)
+		at org.apache.tomcat.util.net.NioEndpoint.bind(NioEndpoint.java:202)
+		at org.apache.tomcat.util.net.AbstractEndpoint.bindWithCleanup(AbstractEndpoint.java:1278)
+		at org.apache.tomcat.util.net.AbstractEndpoint.init(AbstractEndpoint.java:1291)
+		at org.apache.coyote.AbstractProtocol.init(AbstractProtocol.java:622)
+		at org.apache.coyote.http11.AbstractHttp11Protocol.init(AbstractHttp11Protocol.java:77)
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1013)
+		... 13 more
+20-May-2026 20:49:55.253 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1206] milliseconds
+20-May-2026 20:49:55.345 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+20-May-2026 20:49:55.345 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.12]
+20-May-2026 20:49:55.404 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\jakarta-coefficient-app.war]
+20-May-2026 20:49:57.464 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+20-May-2026 20:49:57.603 INFO [main] org.jboss.weld.environment.servlet.EnhancedListener.onStartup WELD-ENV-001008: Initialize Weld using ServletContainerInitializer
+20-May-2026 20:49:57.739 INFO [main] org.jboss.weld.bootstrap.WeldStartup.<clinit> WELD-000900: 5.1.0 (Final)
+20-May-2026 20:49:58.751 INFO [main] org.jboss.weld.bootstrap.WeldStartup.startContainer WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+20-May-2026 20:49:59.770 INFO [main] org.jboss.weld.environment.tomcat.TomcatContainer.initialize WELD-ENV-001100: Tomcat 7+ detected, CDI injection will be available in Servlets, Filters and Listeners.
+20-May-2026 20:50:00.508 INFO [main] org.jboss.weld.environment.servlet.Listener.contextInitialized WELD-ENV-001006: org.jboss.weld.environment.servlet.EnhancedListener used to initialize Weld
+20-May-2026 20:50:00.509 INFO [main] org.jboss.weld.environment.servlet.EnhancedListener.contextInitialized WELD-ENV-001009: org.jboss.weld.environment.servlet.Listener used for ServletRequest and HttpSession notifications
+20-May-2026 20:50:00.679 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\jakarta-coefficient-app.war] has finished in [5,275] ms
+20-May-2026 20:50:00.681 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\docs]
+20-May-2026 20:50:00.768 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\docs] has finished in [87] ms
+20-May-2026 20:50:00.768 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\examples]
+20-May-2026 20:50:02.157 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\examples] has finished in [1,389] ms
+20-May-2026 20:50:02.158 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\host-manager]
+20-May-2026 20:50:02.269 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\host-manager] has finished in [110] ms
+20-May-2026 20:50:02.272 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\manager]
+20-May-2026 20:50:02.370 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\manager] has finished in [97] ms
+20-May-2026 20:50:02.372 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\ROOT]
+20-May-2026 20:50:02.423 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\ROOT] has finished in [52] ms
+20-May-2026 20:50:02.430 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [7177] milliseconds
+20-May-2026 20:50:02.443 SEVERE [main] org.apache.catalina.core.StandardServer.await Failed to create server shutdown socket on address [localhost] and port [8006] (base port [8006] and offset [0])
+	java.net.BindException: Address already in use: bind
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:555)
+		at java.base/sun.nio.ch.Net.bind(Net.java:544)
+		at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:648)
+		at java.base/java.net.ServerSocket.bind(ServerSocket.java:388)
+		at java.base/java.net.ServerSocket.<init>(ServerSocket.java:274)
+		at org.apache.catalina.core.StandardServer.await(StandardServer.java:578)
+		at org.apache.catalina.startup.Catalina.await(Catalina.java:887)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:833)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:347)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:478)
+20-May-2026 20:50:02.443 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8081"]
+20-May-2026 20:50:02.444 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+20-May-2026 20:50:02.536 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8081"]
+20-May-2026 20:50:02.542 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8081"]
+20-May-2026 22:44:04.556 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.12
+20-May-2026 22:44:04.564 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Aug 8 2023 19:16:13 UTC
+20-May-2026 22:44:04.568 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.12.0
+20-May-2026 22:44:04.573 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+20-May-2026 22:44:04.574 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+20-May-2026 22:44:04.574 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+20-May-2026 22:44:04.575 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-17
+20-May-2026 22:44:04.575 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.12+8-LTS-286
+20-May-2026 22:44:04.575 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+20-May-2026 22:44:04.575 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12
+20-May-2026 22:44:04.576 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12
+20-May-2026 22:44:04.589 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\conf\logging.properties
+20-May-2026 22:44:04.589 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+20-May-2026 22:44:04.589 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+20-May-2026 22:44:04.590 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+20-May-2026 22:44:04.590 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+20-May-2026 22:44:04.590 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+20-May-2026 22:44:04.590 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+20-May-2026 22:44:04.591 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+20-May-2026 22:44:04.591 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+20-May-2026 22:44:04.591 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12
+20-May-2026 22:44:04.591 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12
+20-May-2026 22:44:04.592 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\temp
+20-May-2026 22:44:04.612 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;c:\Users\dell\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\dell\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\dell\AppData\Local\Programs\Microsoft VS Code;C:\app\dell\product\23ai\dbhomeFree\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;c:\Users\dell\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Users\dell\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\dell\AppData\Local\Programs\Python\Python312\;C:\Users\dell\AppData\Local\Microsoft\WindowsApps;C:\Users\dell\AppData\Local\Programs\Microsoft VS Code\bin;C:\flutter\bin;C:\Program Files\Android\Android Studio\bin;C:\AndroidSdk\cmdline-tools\latest\bin;C:\Users\dell\AppData\Roaming\npm;C:\Users\dell\.dotnet\tools;C:\Program Files\Java\jdk-17;C:\AndroidSdk\platform-tools;C:\php-8.3.17-nts-Win32-vs16-x64;C:\Users\dell\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\dell\AppData\Local\MongoDBCompass\mongosh-2.5.9-win32-x64\bin;C:\Users\dell\AppData\Local\Programs\Antigravity\bin;C:\Program Files\swipl\bin;c:\Users\dell\.vscode\extensions\vscjava.vscode-java-debug-0.59.0\bundled\scripts\noConfigScripts;c:\Users\dell\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\scripts\noConfigScripts;.]
+20-May-2026 22:44:05.129 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8081"]
+20-May-2026 22:44:05.156 SEVERE [main] org.apache.catalina.util.LifecycleBase.handleSubClassException Failed to initialize component [Connector["http-nio-8081"]]
+	org.apache.catalina.LifecycleException: Protocol handler initialization failed
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1015)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:136)
+		at org.apache.catalina.core.StandardService.initInternal(StandardService.java:549)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:136)
+		at org.apache.catalina.core.StandardServer.initInternal(StandardServer.java:1011)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:136)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:747)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:769)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.catalina.startup.Bootstrap.load(Bootstrap.java:307)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:477)
+	Caused by: java.net.BindException: Address already in use: bind
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:555)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:337)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:294)
+		at org.apache.tomcat.util.net.NioEndpoint.initServerSocket(NioEndpoint.java:247)
+		at org.apache.tomcat.util.net.NioEndpoint.bind(NioEndpoint.java:202)
+		at org.apache.tomcat.util.net.AbstractEndpoint.bindWithCleanup(AbstractEndpoint.java:1278)
+		at org.apache.tomcat.util.net.AbstractEndpoint.init(AbstractEndpoint.java:1291)
+		at org.apache.coyote.AbstractProtocol.init(AbstractProtocol.java:622)
+		at org.apache.coyote.http11.AbstractHttp11Protocol.init(AbstractHttp11Protocol.java:77)
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1013)
+		... 13 more
+20-May-2026 22:44:05.159 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1078] milliseconds
+20-May-2026 22:44:05.241 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+20-May-2026 22:44:05.241 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.12]
+20-May-2026 22:44:05.289 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\jakarta-coefficient-app.war]
+20-May-2026 22:44:07.287 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+20-May-2026 22:44:07.416 INFO [main] org.jboss.weld.environment.servlet.EnhancedListener.onStartup WELD-ENV-001008: Initialize Weld using ServletContainerInitializer
+20-May-2026 22:44:07.506 INFO [main] org.jboss.weld.bootstrap.WeldStartup.<clinit> WELD-000900: 5.1.0 (Final)
+20-May-2026 22:44:08.541 INFO [main] org.jboss.weld.bootstrap.WeldStartup.startContainer WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+20-May-2026 22:44:10.030 INFO [main] org.jboss.weld.environment.tomcat.TomcatContainer.initialize WELD-ENV-001100: Tomcat 7+ detected, CDI injection will be available in Servlets, Filters and Listeners.
+20-May-2026 22:44:10.763 INFO [main] org.jboss.weld.environment.servlet.Listener.contextInitialized WELD-ENV-001006: org.jboss.weld.environment.servlet.EnhancedListener used to initialize Weld
+20-May-2026 22:44:10.763 INFO [main] org.jboss.weld.environment.servlet.EnhancedListener.contextInitialized WELD-ENV-001009: org.jboss.weld.environment.servlet.Listener used for ServletRequest and HttpSession notifications
+20-May-2026 22:44:10.934 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\jakarta-coefficient-app.war] has finished in [5,644] ms
+20-May-2026 22:44:10.935 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\docs]
+20-May-2026 22:44:11.067 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\docs] has finished in [131] ms
+20-May-2026 22:44:11.069 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\examples]
+20-May-2026 22:44:12.864 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\examples] has finished in [1,794] ms
+20-May-2026 22:44:12.865 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\host-manager]
+20-May-2026 22:44:13.017 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\host-manager] has finished in [153] ms
+20-May-2026 22:44:13.019 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\manager]
+20-May-2026 22:44:13.165 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\manager] has finished in [146] ms
+20-May-2026 22:44:13.167 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\ROOT]
+20-May-2026 22:44:13.237 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\dell\Desktop\Projet-J2EE\.tomcat\apache-tomcat-10.1.12\webapps\ROOT] has finished in [70] ms
+20-May-2026 22:44:13.249 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [8090] milliseconds
+20-May-2026 22:44:13.264 SEVERE [main] org.apache.catalina.core.StandardServer.await Failed to create server shutdown socket on address [localhost] and port [8006] (base port [8006] and offset [0])
+	java.net.BindException: Address already in use: bind
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:555)
+		at java.base/sun.nio.ch.Net.bind(Net.java:544)
+		at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:648)
+		at java.base/java.net.ServerSocket.bind(ServerSocket.java:388)
+		at java.base/java.net.ServerSocket.<init>(ServerSocket.java:274)
+		at org.apache.catalina.core.StandardServer.await(StandardServer.java:578)
+		at org.apache.catalina.startup.Catalina.await(Catalina.java:887)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:833)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:347)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:478)
+20-May-2026 22:44:13.265 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8081"]
+20-May-2026 22:44:13.266 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+20-May-2026 22:44:13.376 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8081"]
+20-May-2026 22:44:13.381 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8081"]

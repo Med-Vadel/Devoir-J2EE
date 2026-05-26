@@ -1,0 +1,2 @@
+0:0:0:0:0:0:0:1 - - [25/May/2026:15:53:37 +0400] "GET /jakarta-coefficient-app/coefficient HTTP/1.1" 200 1114
+0:0:0:0:0:0:0:1 - - [25/May/2026:15:53:37 +0400] "GET /jakarta-coefficient-app/css/style.css HTTP/1.1" 304 -

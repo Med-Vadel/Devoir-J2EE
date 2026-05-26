@@ -1,0 +1,6 @@
+0:0:0:0:0:0:0:1 - - [19/May/2026:02:02:24 +0400] "GET /jakarta-coefficient-app/coefficient HTTP/1.1" 500 1401
+0:0:0:0:0:0:0:1 - - [19/May/2026:02:10:01 +0400] "GET /jakarta-coefficient-app/coefficient HTTP/1.1" 500 1401
+0:0:0:0:0:0:0:1 - - [19/May/2026:02:12:23 +0400] "GET /jakarta-coefficient-app/ HTTP/1.1" 200 753
+0:0:0:0:0:0:0:1 - - [19/May/2026:02:12:49 +0400] "POST /jakarta-coefficient-app/coefficient HTTP/1.1" 500 1552
+0:0:0:0:0:0:0:1 - - [19/May/2026:02:55:30 +0400] "POST /jakarta-coefficient-app/coefficient HTTP/1.1" 500 1552
+0:0:0:0:0:0:0:1 - - [19/May/2026:02:55:35 +0400] "GET /jakarta-coefficient-app/ HTTP/1.1" 200 753
